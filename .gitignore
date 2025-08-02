@@ -1,0 +1,17 @@
+# Ignore the virtual environment directory
+venv/
+.venv/
+
+# Ignore Python-specific files
+__pycache__/
+*.pyc
+
+# Ignore IDE-specific files (e.g., from VS Code, PyCharm)
+.vscode/
+.idea/
+
+# Ignore sensitive files (e.g., environment variables)
+.env
+
+# Ignore logs
+*.log
